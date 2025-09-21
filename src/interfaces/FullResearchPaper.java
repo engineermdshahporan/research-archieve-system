@@ -8,6 +8,12 @@ public FullResearchPaper(String fileName){
     public void methodView() {
         System.out.println("Full Research Paper View "+fileName);
     }
-    
+    @Override
+    public void getAuthorName() {
+    }
+
+    @Override
+    public void getPublicationYear() {
+    }
     
 }
